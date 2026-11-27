@@ -1,0 +1,340 @@
+/* Warm, Welcoming Color Palette & Reset */
+:root {
+  --bg-main: #FFFDFB;
+  --bg-warm: #F9F1EB;
+  --primary: #B86B52;       /* Warm Terracotta / Rose Gold */
+  --primary-dark: #96523C;
+  --whatsapp: #25D366;
+  --whatsapp-dark: #1EBE5D;
+  --text-dark: #2D2422;
+  --text-muted: #5F524E;
+  --border-color: #E8DCD5;
+  --white: #FFFFFF;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.text-center {
+  text-align: center;
+}
+.section {
+  padding: 60px 0;
+}
+.bg-light {
+  background-color: var(--bg-warm);
+}
+h1, h2, h3 {
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+h2 {
+  font-size: 2rem;
+}
+.section-subtitle {
+  max-width: 650px;
+  margin: 0 auto 30px auto;
+  color: var(--text-muted);
+}
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+.btn-whatsapp {
+  background-color: var(--whatsapp);
+  color: #0B3B1E;
+}
+.btn-whatsapp:hover {
+  background-color: var(--whatsapp-dark);
+}
+.btn-outline {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+}
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--white);
+}
+/* Navbar */
+.navbar {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+}
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: var(--primary);
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: var(--text-dark);
+}
+/* Hero Section */
+.hero {
+  padding: 60px 0;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.hero-text h1 {
+  font-size: 2.6rem;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-image-box img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.photo-placeholder {
+  display: none;
+  width: 100%;
+  height: 340px;
+  background-color: var(--bg-warm);
+  border: 2px dashed var(--primary);
+  border-radius: 12px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: var(--primary);
+  font-weight: 600;
+}
+/* Service Filter & Cards */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+.filter-btn {
+  padding: 8px 18px;
+  border: 1px solid var(--border-color);
+  background-color: var(--white);
+  color: var(--text-dark);
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.service-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.service-card.hide {
+  display: none;
+}
+.service-card p {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.price {
+  font-weight: 700;
+  color: var(--primary);
+}
+/* Hours & Location */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.info-card {
+  background-color: var(--white);
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+.hours-list {
+  list-style: none;
+}
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--bg-warm);
+}
+.note {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+/* Contact Section */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: start;
+}
+.contact-direct p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+.phone-display {
+  margin-top: 20px;
+  padding: 14px;
+  background-color: var(--bg-warm);
+  border-radius: 8px;
+}
+.contact-form-box {
+  background-color: var(--white);
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--primary);
+  border-color: transparent;
+}
+/* Footer */
+.footer {
+  background-color: var(--text-dark);
+  color: var(--white);
+  padding: 32px 0;
+}
+.copyright {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #D6C7C2;
+}
+/* Responsive Design for Phones & Tablets */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background-color: var(--white);
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .hero-grid,
+  .info-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-image-box img,
+  .photo-placeholder {
+    height: 250px;
+  }
+}

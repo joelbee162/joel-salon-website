@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty Style Studio | Hair, Nails & Beauty Care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Beauty Style Studio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle 
+Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#hours-location">Hours & Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Look Good. Feel Great.</h1>
+        <p>Welcome to Beauty Style Studio. We offer clean, friendly, and affordable 
+hair, nail, and beauty services for everyone.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/254793015780?text=Hello%20Beauty%20Style%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Book on WhatsApp
+          </a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+      </div>
+      <!-- Photo Area (Replace src with your real salon image) -->
+      <div class="hero-image-box">
+        <img src="salon-view.jpg" alt="Inside Beauty Style Studio" 
+onerror="this.style.display='none'; 
+document.getElementById('photoPlaceholder').style.display='flex';">
+        <div id="photoPlaceholder" class="photo-placeholder">
+          <span>Your Salon Photo Goes Here<br><small>(Save image as 
+salon-photo.jpg)</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- About Section -->
+  <section id="about" class="section bg-light">
+    <div class="container text-center">
+      <h2>Why Visit Us?</h2>
+      <p class="section-subtitle">
+        At Beauty Style Studio, we take time to listen to what you want. Whether 
+you need a quick trim, fresh braids, or relaxing nail care, our friendly team 
+makes sure you leave smiling.
+      </p>
+    </div>
+  </section>
+  <!-- Services Section with JavaScript Filter -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="text-center">Our Services</h2>
+      <p class="text-center section-subtitle">Choose a category below to filter 
+our services.</p>
+      <!-- Filter Buttons -->
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-btn active" data-filter="all">All Services</button>
+        <button class="filter-btn" data-filter="hair">Hair & Braiding</button>
+        <button class="filter-btn" data-filter="nails">Nails</button>
+        <button class="filter-btn" data-filter="face">Facial & Makeup</button>
+      </div>
+      <!-- Services Grid -->
+      <div class="services-grid" id="servicesGrid">
+        <div class="service-card" data-category="hair">
+          <h3>Braiding & Weaving</h3>
+          <p>Knotless braids, cornrows, box braids, and neat weave installations.</
+p>
+          <span class="price">From KES 1,000</span>
+        </div>
+        <div class="service-card" data-category="hair">
+          <h3>Wash, Blowdry & Styling</h3>
+          <p>Deep hair wash, conditioning treatment, silk press, or curls.</p>
+          <span class="price">From KES 500</span>
+        </div>
+        <div class="service-card" data-category="hair">
+          <h3>Haircuts & Trims</h3>
+          <p>Clean fades, shape-ups, and healthy split-end trims for men and 
+women.</p>
+          <span class="price">From KES 300</span>
+        </div>
+        <div class="service-card" data-category="nails">
+          <h3>Manicure & Gel Polish</h3>
+          <p>Nail shaping, cuticle care, hand massage, and long-lasting gel 
+polish.</p>
+          <span class="price">From KES 700</span>
+        </div>
+        <div class="service-card" data-category="nails">
+          <h3>Relaxing Pedicure</h3>
+          <p>Warm foot soak, scrub, nail care, and polish for tired feet.</p>
+          <span class="price">From KES 900</span>
+        </div>
+        <div class="service-card" data-category="face">
+          <h3>Facial & Makeup</h3>
+          <p>Gentle skin cleansing facials and natural or event makeup.</p>
+          <span class="price">From KES 1,200</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Opening Hours & Fictional Location -->
+  <section id="hours-location" class="section bg-light">
+    <div class="container info-grid">
+      <div class="info-card">
+        <h3>Opening Hours</h3>
+        <ul class="hours-list">
+          <li><span>Monday - Friday:</span> <strong>8:00 AM - 7:30 PM</
+strong></li>
+          <li><span>Saturday:</span> <strong>8:30 AM - 8:00 PM</strong></li>
+          <li><span>Sunday:</span> <strong>10:00 AM - 5:00 PM</strong></li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Our Location</h3>
+        <p><strong>Sunny Plaza, 1st Floor, Room 12</strong></p>
+        <p>Main Market Street (Opposite City Bus Stage)</p>
+        <p>Town Center</p>
+        <p class="note"><em>*Walk-ins are welcome, or book ahead on 
+WhatsApp!</em></p>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Section (WhatsApp + Formspree) -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div class="contact-direct">
+        <h2>Book or Ask a Question</h2>
+        <p>The fastest way to reach us is on WhatsApp. Tap the button below to 
+send us a message right away.</p>
+       <a href="https://wa.me/254793015780?text=Hello%20Beauty%20Style%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn-whatsapp">
+           Chat on WhatsApp
+       </a>
+         
+        <div class="phone-display">
+          <p><strong>Call / WhatsApp:</strong> 0793 015 780</p>
+        </div>
+      </div>
+      <!-- Formspree Email Form -->
+      <div class="contact-form-box">
+        <h3>Send Us an Email</h3>
+        <!-- Replace YOUR_FORMSPREE_ID with your real Formspree link when 
+publishing -->
+        <form action="https://formspree.io/f/xdegjvnw" method="POST" 
+class="contact-form">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your 
+name" required>
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your 
+email" required>
+          <label for="service">Service Needed</label>
+          <select id="service" name="service">
+            <option value="Hair & Braiding">Hair & Braiding</option>
+            <option value="Nails (Manicure / Pedicure)">Nails (Manicure / 
+Pedicure)</option>
+            <option value="Facial & Makeup">Facial & Makeup</option>
+            <option value="Other Question">Other Question</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us 
+what you need or your preferred time..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send Email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p><strong>Beauty Style Studio</strong> &mdash; Hair, Nails & Beauty 
+Care</p>
+      <p class="copyright">&copy; <span id="year"></span> Beauty Style Studio. 
+Website designed by <strong>Joel Baraka</strong>. <br> sample website and AI generated images</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
